@@ -2,28 +2,23 @@ import {
   Refine,
 } from "@refinedev/core";
 
-import { DevtoolsPanel, DevtoolsProvider } from "@refinedev/devtools";
+import { DevtoolsProvider } from "@refinedev/devtools";
 import { RefineKbar, RefineKbarProvider } from "@refinedev/kbar";
-
 import { BrowserRouter, Route, Routes, Outlet } from "react-router";
-
 import routerProvider, {
   UnsavedChangesNotifier,
   DocumentTitleHandler,
 } from "@refinedev/react-router";
 
 import { BookOpen, Home } from "lucide-react";
-
-import { dataProvider } from "./providers/data";
 import { Layout } from "./components/refine-ui/layout/layout";
-
 import { useNotificationProvider } from "./components/refine-ui/notification/use-notification-provider";
 import { Toaster } from "./components/refine-ui/notification/toaster";
 import { ThemeProvider } from "./components/refine-ui/theme/theme-provider";
-
 import SubjectsCreate from "./pages/subjects/SubjectsCreate";
 import SubjectsList from "./pages/subjects/SubjectsList";
 import Dashboard from "./pages/Dashboard";
+import { dataProvider } from "./providers/data";
 
 import "./App.css";
 
@@ -78,7 +73,7 @@ function App() {
               <UnsavedChangesNotifier />
               <DocumentTitleHandler />
             </Refine>
-            <DevtoolsPanel />
+            
           </DevtoolsProvider>
         </ThemeProvider>
       </RefineKbarProvider>
